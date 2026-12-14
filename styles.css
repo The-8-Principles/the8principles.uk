@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap');
+
+:root {
+	--font-body: 'DM Sans', sans-serif;
+	--font-heading: 'Lexend', sans-serif;
+}
+
+body {
+	font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: var(--font-heading);
+}
+.timeline-center {
+  position: relative;
+}
+.timeline-center::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 1rem;
+  border-left: 2px solid var(--bs-border-color);
+}
+.timeline-center .dot {
+  position: absolute;
+  left: 1rem;
+  top: 1.25rem;
+  width: 1rem;
+  height: 1rem;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: var(--bs-primary);
+  border: 3px solid var(--bs-body-bg);
+}
+@media (min-width: 768px) {
+  .timeline-center::before,
+  .timeline-center .dot {
+    left: 50%;
+  }
+}
